@@ -1,0 +1,36 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.10/schema.json",
+	"vcs": {
+		"enabled": true,
+		"clientKind": "git",
+		"useIgnoreFile": true
+	},
+	"files": {
+		"includes": ["**", "!dist", "!coverage", "!notes/grass-source"]
+	},
+	"formatter": {
+		"enabled": true
+	},
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"recommended": true
+		}
+	},
+	"overrides": [
+		{
+			"includes": ["test/**", "tests/**"],
+			"javascript": {
+				"globals": [
+					"describe",
+					"it",
+					"test",
+					"before",
+					"after",
+					"beforeEach",
+					"afterEach"
+				]
+			}
+		}
+	]
+}
