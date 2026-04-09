@@ -41,6 +41,10 @@ export interface SignedDistance3 {
   gradient(p: Vec3): Vec3;
 }
 
+export interface ClosestPointProvider3 {
+  closestPoint(p: Vec3): { point: Vec3; normal: Vec3 };
+}
+
 export interface SharpFeatureDistance3 {
   distanceToSharpFeature(p: Vec3): number;
 }
