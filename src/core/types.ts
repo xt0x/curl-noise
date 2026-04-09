@@ -41,6 +41,10 @@ export interface SignedDistance3 {
   gradient(p: Vec3): Vec3;
 }
 
+export interface ClosestPointProvider2 {
+  closestPoint(p: Vec2): { point: Vec2; normal: Vec2 };
+}
+
 export interface ClosestPointProvider3 {
   closestPoint(p: Vec3): { point: Vec3; normal: Vec3 };
 }
