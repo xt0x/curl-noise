@@ -25,6 +25,8 @@
 					"describe",
 					"it",
 					"test",
+					"expect",
+					"vi",
 					"before",
 					"after",
 					"beforeEach",
