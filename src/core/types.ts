@@ -22,8 +22,8 @@ export interface Domain2 {
 }
 
 export interface Domain3 {
-	min: Vec3;
-	max: Vec3;
+  min: Vec3;
+  max: Vec3;
 }
 
 export type Potential2 = (p: Vec2, t: number) => number;
@@ -31,3 +31,12 @@ export type Potential3 = (p: Vec3, t: number) => Vec3;
 
 export type VectorField2 = (p: Vec2, t: number) => Vec2;
 export type VectorField3 = (p: Vec3, t: number) => Vec3;
+
+export interface SignedDistance2 {
+  distance(p: Vec2): number;
+}
+
+export interface SignedDistance3 {
+  distance(p: Vec3): number;
+  gradient(p: Vec3): Vec3;
+}
