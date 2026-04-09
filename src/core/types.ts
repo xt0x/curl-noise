@@ -31,3 +31,24 @@ export type Potential3 = (p: Vec3, t: number) => Vec3;
 
 export type VectorField2 = (p: Vec2, t: number) => Vec2;
 export type VectorField3 = (p: Vec3, t: number) => Vec3;
+
+export interface SignedDistance2 {
+	distance(p: Vec2): number;
+}
+
+export interface SignedDistance3 {
+	distance(p: Vec3): number;
+	gradient(p: Vec3): Vec3;
+}
+
+export interface ClosestPointProvider2 {
+	closestPoint(p: Vec2): { point: Vec2; normal: Vec2 };
+}
+
+export interface ClosestPointProvider3 {
+	closestPoint(p: Vec3): { point: Vec3; normal: Vec3 };
+}
+
+export interface SharpFeatureDistance3 {
+	distanceToSharpFeature(p: Vec3): number;
+}
