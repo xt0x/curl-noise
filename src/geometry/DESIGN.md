@@ -2,3 +2,4 @@
 
 - Provides analytic signed-distance fields for 2D and 3D primitives.
 - Adapts mesh-backed distance/closest-point/sharp-feature contracts.
+- Exposes helpers for sharp feature distance queries.
