@@ -40,3 +40,7 @@ export interface SignedDistance3 {
   distance(p: Vec3): number;
   gradient(p: Vec3): Vec3;
 }
+
+export interface SharpFeatureDistance3 {
+  distanceToSharpFeature(p: Vec3): number;
+}

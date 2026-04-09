@@ -1,3 +1,3 @@
 # Boundary
 
-- Implements the spec-mandated ramp function used for boundary constraints.
+- Implements ramp and 3D potential constraint logic per the spec.
