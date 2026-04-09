@@ -1,3 +1,3 @@
 # Advection
 
-- Provides Runge-Kutta integrators for particle advection.
+- Provides Runge-Kutta integrators and particle advection helpers.
