@@ -1,0 +1,33 @@
+export interface Vec2 {
+	x: number;
+	y: number;
+}
+
+export interface Vec3 {
+	x: number;
+	y: number;
+	z: number;
+}
+
+export interface Vec4 {
+	x: number;
+	y: number;
+	z: number;
+	w: number;
+}
+
+export interface Domain2 {
+	min: Vec2;
+	max: Vec2;
+}
+
+export interface Domain3 {
+	min: Vec3;
+	max: Vec3;
+}
+
+export type Potential2 = (p: Vec2, t: number) => number;
+export type Potential3 = (p: Vec3, t: number) => Vec3;
+
+export type VectorField2 = (p: Vec2, t: number) => Vec2;
+export type VectorField3 = (p: Vec3, t: number) => Vec3;
