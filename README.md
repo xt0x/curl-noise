@@ -24,7 +24,7 @@ The repository includes the following:
 - Particle advection, divergence diagnostics, and boundary-normal diagnostics
 - SVG / OBJ / JSON string renderers
 
-## Quick start instructions
+## Quick start 
 
 ### Prerequisites
 
