@@ -81,7 +81,6 @@ pnpm exec tsx examples/minimal.ts
 
 ```text
 .
-├─ docs/           # Normative specs, plans, and README spec
 ├─ src/
 │  ├─ advection/   # RK2/RK4 and particle advection
 │  ├─ assemble/    # Field assembly for figure1 / figure2 / moving rigid
